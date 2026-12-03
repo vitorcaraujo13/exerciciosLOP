@@ -1,0 +1,14 @@
+#Declaração de variáveis
+cadeia nome 
+caracter sexo 
+cadeia estadoCivil  
+
+#Recebendo valores do user
+ler(nome, sexo, estadoCivil)
+
+
+#Verificar se A + B é menor C 
+se sexo == 'F' e estadoCivil == "CASADA":
+    escrever("Mulher e Casada")
+senão:
+    escrever("Não é Mulher ou não é Casada")

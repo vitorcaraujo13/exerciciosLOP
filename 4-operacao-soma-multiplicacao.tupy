@@ -1,0 +1,15 @@
+# Declarar variáveis
+inteiro A
+inteiro B
+inteiro C
+
+# Entrada de dados
+ler(A, B)
+
+# Verificar se A e B são iguais
+se A == B:
+    C <- A + B
+    escrever("Os valores são iguais. Soma:", C)
+senão:
+    C <- A * B
+    escrever("Os valores são diferentes. Multiplicação:", C)

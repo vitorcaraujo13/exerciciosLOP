@@ -1,0 +1,17 @@
+inteiro a
+
+ler(a)
+
+se (a >= 0):
+    a <- a*2
+    escrever("O número é positivo, e seu dobro é: " + a)
+senão:
+    a <- a*3
+    escrever("O número é negativo, e seu triplo é: " + a)
+    
+se (a >= 0):
+    a <- a*2
+    escrever("E esse é positivo, e seu dobro é: " + a)
+senão:
+    a <- a*3
+    escrever("E esse é negativo, e seu triplo é: " + a)

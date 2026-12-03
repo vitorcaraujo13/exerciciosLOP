@@ -1,0 +1,15 @@
+#Declaração de variáveis
+inteiro a
+inteiro b
+inteiro c 
+
+#Atribuindo valores as variáveis
+a <- 10
+b <- 2 
+c <- 10
+
+#Verificar se A + B é menor C 
+se (a+b) < c:
+    escrever("A soma de A + B é menor C")
+senão:
+    escrever("C é menor")

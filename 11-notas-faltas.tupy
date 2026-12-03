@@ -1,0 +1,12 @@
+inteiro faltas
+real notaFinal
+ler(faltas)
+ler(notaFinal)
+
+se faltas > 15:
+    escrever("Reprovado por faltas")
+senao:
+    se notaFinal >= 50.0:
+        escrever("Aprovado")
+    senao:
+        escrever("Reprovado por nota")

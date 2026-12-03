@@ -1,0 +1,10 @@
+real valor
+ler(valor)
+
+se valor > 100.0 e valor >= 0.0:
+    valor <- valor * 0.9
+senao se:
+    valor <- valor * 0.95
+senao:
+    escrever("valor invalido")
+escrever(valor)

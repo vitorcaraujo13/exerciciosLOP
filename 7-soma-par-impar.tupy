@@ -1,0 +1,9 @@
+inteiro a 
+ler(a)
+
+se a mod 2 != 0:
+    a <- a + 8
+    escrever("Ímpar. Resultado: "+ a)
+senao:
+    a <- a + 5
+    escrever("Par. Resultado: "+ a)

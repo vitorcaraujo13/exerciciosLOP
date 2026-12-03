@@ -1,0 +1,17 @@
+lógico a
+lógico b
+
+escrever("Atribua algo as variáveis verdadeiras")
+ler(a)
+ler(b)
+escrever("-=" * 20)
+
+se (a==falso) e (b==falso):
+    escrever("Ambos são falsos")
+    
+senão se (a==verdadeiro) e (b==verdadeiro):
+    escrever("Ambos são verdadeiros")
+    
+senão: 
+    escrever("Possuem valores diferentes")
+    

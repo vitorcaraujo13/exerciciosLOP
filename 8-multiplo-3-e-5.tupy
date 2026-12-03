@@ -1,0 +1,7 @@
+inteiro a
+ler(a)
+
+se (a mod 3 = 0) e (a mod 5 = 0):
+    escrever("É multiplo de 3 e 5")
+senao:
+    escrever("Não é multiplo de 3 e 5")

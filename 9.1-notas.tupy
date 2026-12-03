@@ -1,0 +1,15 @@
+#Variaveis
+real nota
+ler(nota)
+
+#Comparações
+se nota < 5.0 e nota >= 0.0:
+    escrever("Reprovado")
+senao se nota < 7.0 e nota >= 5.0:
+    
+    escrever("Recuperação")
+
+senao se nota<=10.0 e nota >= 7.0:
+    escrever("Aprovado")
+senao:
+    escrever("Nota invalida")
